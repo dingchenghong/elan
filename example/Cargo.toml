@@ -1,0 +1,16 @@
+[package]
+name = "elan-example"
+version = { workspace = true }
+edition = { workspace = true }
+authors = ["2857000511@qq.com"]
+description = "Example project for elan framework"
+license = "MIT"
+repository = "https://github.com/dingchenghong/elan"
+
+[dependencies]
+elan-core = { path = "../elan-core" }
+elan-macro = { path = "../elan-macro" }
+serde = { workspace = true }
+utoipa = { workspace = true }
+utoipa-swagger-ui = { workspace = true }
+tokio = { workspace = true }

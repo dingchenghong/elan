@@ -1,0 +1,15 @@
+[package]
+name = "elan-macro"
+version = { workspace = true }
+edition = { workspace = true }
+authors = ["2857000511@qq.com"]
+description = "Proc macros for elan: annotation-driven web framework"
+license = "MIT"
+repository = "https://github.com/dingchenghong/elan"
+proc-macro = true  # 声明为过程宏 crate
+
+[dependencies]
+syn = { version = "2.0", features = ["full", "extra-traits"] }
+quote = "1.0"
+proc-macro2 = "1.0"
+warp = { workspace = true }
